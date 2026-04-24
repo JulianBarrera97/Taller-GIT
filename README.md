@@ -1,4 +1,7 @@
 #TALLER GIT
 
 
-**Nombre**: Julian Barrera
+**Nombre**: Julian Barrera.
+
+
+**Carrera**: Ingenieria de Sistemas y computo.
